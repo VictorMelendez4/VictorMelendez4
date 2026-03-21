@@ -1,4 +1,4 @@
-<h2 align="left">Hi, I'm Victor Melendez 👋<br><br>Computer Systems Engineering Student<br>Experience in Software Development, MERN Stack, and AI Fundamentals</h2>
+<h2 align="left">Hi, I'm Victor Melendez <br><br>Computer Systems Engineering Student<br>Experience in Software Development, MERN Stack, and AI Fundamentals</h2>
 
 ###
 
@@ -27,13 +27,6 @@ I have a strong foundation in problem solving and logical reasoning, developed t
 ###
 
 <h3 align="left">Projects</h3>
-
-<p align="left">
-- ApiMovies (Kotlin – API development)<br>
-- FireBaseNotes (Kotlin – Firebase integration)<br>
-- sistema-tickets (MERN Stack – full-stack web application)<br>
-- CARRERA_IA (Python – AI fundamentals)
-</p>
 
 ###
 
