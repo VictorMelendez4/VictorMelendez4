@@ -18,7 +18,6 @@ I also have experience using Python for data analytics, machine learning pipelin
 
 <h3 align="left">Projects</h3>
 
-- **[North Code - Sistema de Gestión de Soporte TI](https://github.com/VictorMelendez4/sistema-tickets)** — Full-stack IT support ticket system (MERN stack, JWT auth, SLA tracking, dashboards) deployed on Oracle Cloud.
 - **[MicroStop Detection RNN](https://github.com/VictorMelendez4/MicroStop_Detection_RNN)** — Deep Learning (LSTM + Attention) pipeline for industrial SCADA micro-stop detection, prediction, and cause analysis.
 - **[MLB Data Science](https://github.com/VictorMelendez4/Proyecto_MLB_DataScience)** — Exploratory data analysis and statistical modeling on MLB datasets in Python.
 - **[FlyRank ML Internship](https://github.com/VictorMelendez4/flyrank-ml-internship)** — Machine learning pipeline, modeling, and evaluation notebooks.
