@@ -1,4 +1,4 @@
-<h2 align="left">Hi, I'm Victor Melendez <br><br>Computer Systems Engineering Student<br>Experience in Software Development, MERN Stack, and AI Fundamentals</h2>
+<h2 align="left">Hi, I'm Victor Melendez <br><br>Computer Systems Engineering Student<br>Data Analytics, ML Pipelines & Full-Stack Development (MERN / TypeScript)</h2>
 
 ###
 
@@ -7,12 +7,22 @@
 <p align="left">
 Computer Systems Engineering student with practical experience in software development across mobile, web, and backend environments.
 <br><br>
-I have developed applications using Kotlin and Firebase, focusing on data management and system integration. Additionally, I have built full-stack web applications using the MERN stack (MongoDB, Express, React, Node.js), applying backend logic, database integration, and structured system design.
+I have developed applications using Kotlin and Firebase, focusing on data management and system integration. Additionally, I have built full-stack web applications using the MERN stack (MongoDB, Express, React, Node.js) and TypeScript, applying backend logic, database integration, and structured system design.
 <br><br>
-I also have experience using Python for data handling and foundational concepts in artificial intelligence, including data processing and algorithmic thinking.
+I also have experience using Python for data analytics, machine learning pipelines, and deep learning models.
 <br><br>
-I have a strong foundation in problem solving and logical reasoning, developed through academic work and hands-on projects.
+🌐 <strong>Portfolio:</strong> <a href="https://victormelendez4.github.io/portafolio-victor/" target="_blank">victormelendez4.github.io/portafolio-victor</a>
 </p>
+
+###
+
+<h3 align="left">Projects</h3>
+
+- **[North Code - Sistema de Gestión de Soporte TI](https://github.com/VictorMelendez4/sistema-tickets)** — Full-stack IT support ticket system (MERN stack, JWT auth, SLA tracking, dashboards) deployed on Oracle Cloud.
+- **[MicroStop Detection RNN](https://github.com/VictorMelendez4/MicroStop_Detection_RNN)** — Deep Learning (LSTM + Attention) pipeline for industrial SCADA micro-stop detection, prediction, and cause analysis.
+- **[MLB Data Science](https://github.com/VictorMelendez4/Proyecto_MLB_DataScience)** — Exploratory data analysis and statistical modeling on MLB datasets in Python.
+- **[FlyRank ML Internship](https://github.com/VictorMelendez4/flyrank-ml-internship)** — Machine learning pipeline, modeling, and evaluation notebooks.
+- **[Personal Portfolio](https://github.com/VictorMelendez4/portafolio-victor)** — Web portfolio showcasing Data Analytics, Python, SQL, and ML projects ([Live Demo](https://victormelendez4.github.io/portafolio-victor/)).
 
 ###
 
@@ -23,10 +33,6 @@ I have a strong foundation in problem solving and logical reasoning, developed t
 - Cisco Networking Academy – Introduction to Cybersecurity<br>
 - Microsoft Learn – GitHub Copilot
 </p>
-
-###
-
-<h3 align="left">Projects</h3>
 
 ###
 
@@ -42,9 +48,15 @@ I have a strong foundation in problem solving and logical reasoning, developed t
 ###
 
 <div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo" />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
   <img width="12" />
